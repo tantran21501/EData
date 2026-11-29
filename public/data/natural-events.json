@@ -3,7 +3,7 @@
   "dataset": "natural_events",
   "source": "NASA EONET",
   "source_url": "https://eonet.gsfc.nasa.gov/api/v3/events?status=all&days=30&limit=500",
-  "generated_at": "2026-11-28T23:43:38.214Z",
+  "generated_at": "2026-11-29T07:36:17.838Z",
   "period": "past_30_days",
   "count": 500,
   "items": [
@@ -28530,6 +28530,33 @@
         }
       ],
       "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359"
+    },
+    {
+      "id": "EONET_6051",
+      "title": "Iceberg C39",
+      "description": null,
+      "closed_at": null,
+      "categories": [
+        {
+          "id": "seaLakeIce",
+          "title": "Sea and Lake Ice"
+        }
+      ],
+      "geometry_type": "Point",
+      "coordinates": [
+        54,
+        -65.32
+      ],
+      "observed_at": "2026-11-20T00:00:00Z",
+      "magnitude_value": 24,
+      "magnitude_unit": "NM^2",
+      "sources": [
+        {
+          "id": "NATICE",
+          "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv"
+        }
+      ],
+      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6051"
     },
     {
       "id": "EONET_6288",
@@ -83168,6 +83195,64 @@
         }
       ],
       "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26469"
+    },
+    {
+      "id": "EONET_6424",
+      "title": "Iceberg D33B",
+      "description": null,
+      "closed_at": null,
+      "categories": [
+        {
+          "id": "seaLakeIce",
+          "title": "Sea and Lake Ice"
+        }
+      ],
+      "geometry_type": "Point",
+      "coordinates": [
+        -36.91,
+        -55.17
+      ],
+      "observed_at": "2026-11-20T00:00:00Z",
+      "magnitude_value": 252,
+      "magnitude_unit": "NM^2",
+      "sources": [
+        {
+          "id": "NATICE",
+          "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv"
+        }
+      ],
+      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6424"
+    },
+    {
+      "id": "EONET_6523",
+      "title": "Iceberg A83",
+      "description": null,
+      "closed_at": null,
+      "categories": [
+        {
+          "id": "seaLakeIce",
+          "title": "Sea and Lake Ice"
+        }
+      ],
+      "geometry_type": "Point",
+      "coordinates": [
+        -49.92,
+        -59.09
+      ],
+      "observed_at": "2026-11-26T00:00:00Z",
+      "magnitude_value": 84,
+      "magnitude_unit": "NM^2",
+      "sources": [
+        {
+          "id": "EO",
+          "url": "https://earthobservatory.nasa.gov/images/152848/antarctic-ice-shelf-spawns-iceberg-a-83"
+        },
+        {
+          "id": "NATICE",
+          "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv"
+        }
+      ],
+      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6523"
     },
     {
       "id": "EONET_26555",
@@ -163971,6 +164056,33 @@
       "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_2736"
     },
     {
+      "id": "EONET_6320",
+      "title": "Iceberg A81",
+      "description": null,
+      "closed_at": null,
+      "categories": [
+        {
+          "id": "seaLakeIce",
+          "title": "Sea and Lake Ice"
+        }
+      ],
+      "geometry_type": "Point",
+      "coordinates": [
+        -35.52,
+        -53.85
+      ],
+      "observed_at": "2026-11-26T00:00:00Z",
+      "magnitude_value": 700,
+      "magnitude_unit": "NM^2",
+      "sources": [
+        {
+          "id": "NATICE",
+          "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv"
+        }
+      ],
+      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320"
+    },
+    {
       "id": "EONET_6474",
       "title": "Iceberg D35",
       "description": null,
@@ -163996,6 +164108,60 @@
         }
       ],
       "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6474"
+    },
+    {
+      "id": "EONET_12618",
+      "title": "Iceberg A84",
+      "description": null,
+      "closed_at": null,
+      "categories": [
+        {
+          "id": "seaLakeIce",
+          "title": "Sea and Lake Ice"
+        }
+      ],
+      "geometry_type": "Point",
+      "coordinates": [
+        -88.4,
+        -68.67
+      ],
+      "observed_at": "2026-11-20T00:00:00Z",
+      "magnitude_value": 72,
+      "magnitude_unit": "NM^2",
+      "sources": [
+        {
+          "id": "NATICE",
+          "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv"
+        }
+      ],
+      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_12618"
+    },
+    {
+      "id": "EONET_12716",
+      "title": "Iceberg A85",
+      "description": null,
+      "closed_at": null,
+      "categories": [
+        {
+          "id": "seaLakeIce",
+          "title": "Sea and Lake Ice"
+        }
+      ],
+      "geometry_type": "Point",
+      "coordinates": [
+        -43.99,
+        -54.97
+      ],
+      "observed_at": "2026-11-20T00:00:00Z",
+      "magnitude_value": 30,
+      "magnitude_unit": "NM^2",
+      "sources": [
+        {
+          "id": "NATICE",
+          "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv"
+        }
+      ],
+      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_12716"
     },
     {
       "id": "EONET_26165",
@@ -206720,168 +206886,6 @@
         }
       ],
       "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26199"
-    },
-    {
-      "id": "EONET_26200",
-      "title": "Wildfire in Botswana 1033587",
-      "description": null,
-      "closed_at": "2026-11-08T00:00:00Z",
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "geometry_type": "Point",
-      "coordinates": [
-        22.629712323136,
-        -24.520225512845
-      ],
-      "observed_at": "2026-11-05T19:00:00Z",
-      "magnitude_value": 6885,
-      "magnitude_unit": "hectare",
-      "sources": [
-        {
-          "id": "GDACS",
-          "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033587"
-        }
-      ],
-      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26200"
-    },
-    {
-      "id": "EONET_26201",
-      "title": "Wildfire in Australia 1033610",
-      "description": null,
-      "closed_at": "2026-11-08T00:00:00Z",
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "geometry_type": "Point",
-      "coordinates": [
-        142.26479694322,
-        -11.215822138039
-      ],
-      "observed_at": "2026-11-05T19:00:00Z",
-      "magnitude_value": 7368,
-      "magnitude_unit": "hectare",
-      "sources": [
-        {
-          "id": "GDACS",
-          "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033610"
-        }
-      ],
-      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26201"
-    },
-    {
-      "id": "EONET_26202",
-      "title": "Wildfire in Botswana 1033611",
-      "description": null,
-      "closed_at": "2026-11-08T00:00:00Z",
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "geometry_type": "Point",
-      "coordinates": [
-        22.573642759698,
-        -24.311400934565
-      ],
-      "observed_at": "2026-11-05T19:00:00Z",
-      "magnitude_value": 8497,
-      "magnitude_unit": "hectare",
-      "sources": [
-        {
-          "id": "GDACS",
-          "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033611"
-        }
-      ],
-      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26202"
-    },
-    {
-      "id": "EONET_26203",
-      "title": "Wildfire in Australia 1033612",
-      "description": null,
-      "closed_at": "2026-11-08T00:00:00Z",
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "geometry_type": "Point",
-      "coordinates": [
-        144.06203890558,
-        -16.9322589325
-      ],
-      "observed_at": "2026-11-05T19:00:00Z",
-      "magnitude_value": 8096,
-      "magnitude_unit": "hectare",
-      "sources": [
-        {
-          "id": "GDACS",
-          "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033612"
-        }
-      ],
-      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26203"
-    },
-    {
-      "id": "EONET_26204",
-      "title": "Wildfire in Australia 1033625",
-      "description": null,
-      "closed_at": "2026-11-08T00:00:00Z",
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "geometry_type": "Point",
-      "coordinates": [
-        126.85977542358,
-        -19.28905642703
-      ],
-      "observed_at": "2026-11-05T19:00:00Z",
-      "magnitude_value": 10084,
-      "magnitude_unit": "hectare",
-      "sources": [
-        {
-          "id": "GDACS",
-          "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033625"
-        }
-      ],
-      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26204"
-    },
-    {
-      "id": "EONET_26205",
-      "title": "Wildfire in Botswana 1033634",
-      "description": null,
-      "closed_at": "2026-11-08T00:00:00Z",
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "geometry_type": "Point",
-      "coordinates": [
-        22.115430091077,
-        -24.715160819866
-      ],
-      "observed_at": "2026-11-05T19:00:00Z",
-      "magnitude_value": 7608,
-      "magnitude_unit": "hectare",
-      "sources": [
-        {
-          "id": "GDACS",
-          "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033634"
-        }
-      ],
-      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26205"
     }
   ]
 }
