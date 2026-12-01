@@ -1,6 +1,6 @@
 {
   "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_week.geojson": {
-    "lastModified": "Mon, 30 Nov 2026 13:51:15 GMT"
+    "lastModified": "Tue, 01 Dec 2026 05:50:06 GMT"
   },
   "https://eonet.gsfc.nasa.gov/api/v3/events?status=all&days=30&limit=500": {},
   "celestrak-stations": {},
@@ -8,7 +8,7 @@
   "celestrak-starlink": {},
   "celestrak-active": {},
   "noaa-kp": {
-    "etag": "W/\"121a-6617eb084398a\"",
-    "lastModified": "Mon, 30 Nov 2026 13:50:15 GMT"
+    "etag": "W/\"1133-6618c16fbfb58\"",
+    "lastModified": "Tue, 01 Dec 2026 05:49:29 GMT"
   }
 }
