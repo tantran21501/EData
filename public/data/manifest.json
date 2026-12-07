@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:56:51.452Z",
+  "generated_at": "2026-12-07T00:20:47.029Z",
   "dispatcher_schedule": "Every 3 hours at minute 17 UTC",
   "estimated_max_upstream_requests_per_day": 44,
   "datasets": {
@@ -8,14 +8,14 @@
       "file": "earthquakes.json",
       "interval_hours": 3,
       "request_budget_per_run": 1,
-      "last_success_at": "2026-12-06T17:56:39.203Z",
+      "last_success_at": "2026-12-07T00:19:42.099Z",
       "last_error": null
     },
     "naturalEvents": {
       "file": "natural-events.json",
       "interval_hours": 6,
       "request_budget_per_run": 1,
-      "last_success_at": "2026-12-06T17:56:40.192Z",
+      "last_success_at": "2026-12-07T00:19:43.321Z",
       "last_error": null
     },
     "satellites": {
@@ -23,7 +23,7 @@
       "interval_hours": 12,
       "request_budget_per_run": 4,
       "last_success_at": "2026-12-06T07:42:18.275Z",
-      "last_error": null
+      "last_error": "fetch failed"
     },
     "spaceWeather": {
       "file": "space-weather.json",
