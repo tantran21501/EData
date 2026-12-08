@@ -3,7 +3,7 @@
   "dataset": "natural_events",
   "source": "NASA EONET",
   "source_url": "https://eonet.gsfc.nasa.gov/api/v3/events?status=all&days=30&limit=500",
-  "generated_at": "2026-12-07T13:39:45.510Z",
+  "generated_at": "2026-12-08T04:26:39.584Z",
   "period": "past_30_days",
   "count": 500,
   "items": [
@@ -13488,11 +13488,11 @@
       ],
       "geometry_type": "Point",
       "coordinates": [
-        83.3,
-        -4.6
+        82.8,
+        -5.5
       ],
-      "observed_at": "2026-12-07T06:00:00Z",
-      "magnitude_value": 110,
+      "observed_at": "2026-12-07T18:00:00Z",
+      "magnitude_value": 120,
       "magnitude_unit": "kts",
       "sources": [
         {
