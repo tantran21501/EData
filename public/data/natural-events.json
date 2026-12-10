@@ -3,7 +3,7 @@
   "dataset": "natural_events",
   "source": "NASA EONET",
   "source_url": "https://eonet.gsfc.nasa.gov/api/v3/events?status=all&days=30&limit=500",
-  "generated_at": "2026-12-09T21:12:40.968Z",
+  "generated_at": "2026-12-10T09:44:34.686Z",
   "period": "past_30_days",
   "count": 500,
   "items": [
@@ -47,11 +47,11 @@
       ],
       "geometry_type": "Point",
       "coordinates": [
-        78.1,
-        1.4
+        76.5,
+        1.5
       ],
-      "observed_at": "2026-12-09T12:00:00Z",
-      "magnitude_value": 50,
+      "observed_at": "2026-12-10T00:00:00Z",
+      "magnitude_value": 65,
       "magnitude_unit": "kts",
       "sources": [
         {
@@ -14802,7 +14802,7 @@
       "id": "EONET_26868",
       "title": "Tropical Cyclone Xavier",
       "description": null,
-      "closed_at": null,
+      "closed_at": "2026-12-10T00:00:00Z",
       "categories": [
         {
           "id": "severeStorms",
@@ -14838,11 +14838,11 @@
       ],
       "geometry_type": "Point",
       "coordinates": [
-        79.6,
-        -7.5
+        79.1,
+        -7.8
       ],
-      "observed_at": "2026-12-09T12:00:00Z",
-      "magnitude_value": 120,
+      "observed_at": "2026-12-10T00:00:00Z",
+      "magnitude_value": 95,
       "magnitude_unit": "kts",
       "sources": [
         {
