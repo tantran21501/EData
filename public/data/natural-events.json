@@ -3,10 +3,37 @@
   "dataset": "natural_events",
   "source": "NASA EONET",
   "source_url": "https://eonet.gsfc.nasa.gov/api/v3/events?status=all&days=30&limit=500",
-  "generated_at": "2026-12-10T09:44:34.686Z",
+  "generated_at": "2026-12-11T05:55:58.887Z",
   "period": "past_30_days",
   "count": 500,
   "items": [
+    {
+      "id": "EONET_27004",
+      "title": "Prescribed Fire LBJ Flatrock Ignition Complex RX, Wise, Texas",
+      "description": null,
+      "closed_at": "2026-12-09T00:00:00Z",
+      "categories": [
+        {
+          "id": "wildfires",
+          "title": "Wildfires"
+        }
+      ],
+      "geometry_type": "Point",
+      "coordinates": [
+        -97.639217,
+        33.327
+      ],
+      "observed_at": "2026-12-09T10:14:00Z",
+      "magnitude_value": 684,
+      "magnitude_unit": "acres",
+      "sources": [
+        {
+          "id": "IRWIN",
+          "url": "https://irwin.doi.gov/observer/incidents/2026-TXTXF-000447"
+        }
+      ],
+      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27004"
+    },
     {
       "id": "EONET_26969",
       "title": "Wildfire in Australia 1034334",
@@ -35,6 +62,33 @@
       "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26969"
     },
     {
+      "id": "EONET_27005",
+      "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+      "description": null,
+      "closed_at": null,
+      "categories": [
+        {
+          "id": "wildfires",
+          "title": "Wildfires"
+        }
+      ],
+      "geometry_type": "Point",
+      "coordinates": [
+        -117.531232,
+        48.808126
+      ],
+      "observed_at": "2026-12-08T12:38:00Z",
+      "magnitude_value": 1088,
+      "magnitude_unit": "acres",
+      "sources": [
+        {
+          "id": "IRWIN",
+          "url": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001077"
+        }
+      ],
+      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27005"
+    },
+    {
       "id": "EONET_26968",
       "title": "Tropical Cyclone Kaani",
       "description": null,
@@ -47,11 +101,11 @@
       ],
       "geometry_type": "Point",
       "coordinates": [
-        76.5,
-        1.5
+        73.7,
+        1.9
       ],
-      "observed_at": "2026-12-10T00:00:00Z",
-      "magnitude_value": 65,
+      "observed_at": "2026-12-10T18:00:00Z",
+      "magnitude_value": 45,
       "magnitude_unit": "kts",
       "sources": [
         {
@@ -168,6 +222,33 @@
         }
       ],
       "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26973"
+    },
+    {
+      "id": "EONET_27006",
+      "title": "Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas",
+      "description": null,
+      "closed_at": null,
+      "categories": [
+        {
+          "id": "wildfires",
+          "title": "Wildfires"
+        }
+      ],
+      "geometry_type": "Point",
+      "coordinates": [
+        -95.2637,
+        29.15425
+      ],
+      "observed_at": "2026-12-07T09:39:00Z",
+      "magnitude_value": 1094,
+      "magnitude_unit": "acres",
+      "sources": [
+        {
+          "id": "IRWIN",
+          "url": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000444"
+        }
+      ],
+      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27006"
     },
     {
       "id": "EONET_26834",
@@ -14799,6 +14880,33 @@
       "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26992"
     },
     {
+      "id": "EONET_27008",
+      "title": "Prescribed Fire NP RX - KALISPEL MOON TS, Pend Oreille, Washington",
+      "description": null,
+      "closed_at": null,
+      "categories": [
+        {
+          "id": "wildfires",
+          "title": "Wildfires"
+        }
+      ],
+      "geometry_type": "Point",
+      "coordinates": [
+        -117.212877,
+        48.44989
+      ],
+      "observed_at": "2026-12-03T12:56:00Z",
+      "magnitude_value": 825,
+      "magnitude_unit": "acres",
+      "sources": [
+        {
+          "id": "IRWIN",
+          "url": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001072"
+        }
+      ],
+      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27008"
+    },
+    {
       "id": "EONET_26868",
       "title": "Tropical Cyclone Xavier",
       "description": null,
@@ -14838,11 +14946,11 @@
       ],
       "geometry_type": "Point",
       "coordinates": [
-        79.1,
-        -7.8
+        77.4,
+        -8.6
       ],
-      "observed_at": "2026-12-10T00:00:00Z",
-      "magnitude_value": 95,
+      "observed_at": "2026-12-10T18:00:00Z",
+      "magnitude_value": 105,
       "magnitude_unit": "kts",
       "sources": [
         {
@@ -15202,6 +15310,33 @@
         }
       ],
       "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26997"
+    },
+    {
+      "id": "EONET_27009",
+      "title": "Prescribed Fire RED - Left Fork RX, Leslie, Kentucky",
+      "description": null,
+      "closed_at": null,
+      "categories": [
+        {
+          "id": "wildfires",
+          "title": "Wildfires"
+        }
+      ],
+      "geometry_type": "Point",
+      "coordinates": [
+        -83.505467,
+        37.0913
+      ],
+      "observed_at": "2026-12-02T16:21:00Z",
+      "magnitude_value": 2241,
+      "magnitude_unit": "acres",
+      "sources": [
+        {
+          "id": "IRWIN",
+          "url": "https://irwin.doi.gov/observer/incidents/2026-KYDBF-260340"
+        }
+      ],
+      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27009"
     },
     {
       "id": "EONET_26866",
@@ -153645,6 +153780,33 @@
       "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26569"
     },
     {
+      "id": "EONET_27007",
+      "title": "Prescribed Fire BBR FY 27 Hunter RX, Matagorda, Texas",
+      "description": null,
+      "closed_at": null,
+      "categories": [
+        {
+          "id": "wildfires",
+          "title": "Wildfires"
+        }
+      ],
+      "geometry_type": "Point",
+      "coordinates": [
+        -95.80795,
+        28.762433
+      ],
+      "observed_at": "2026-11-18T09:44:00Z",
+      "magnitude_value": 1016,
+      "magnitude_unit": "acres",
+      "sources": [
+        {
+          "id": "IRWIN",
+          "url": "https://irwin.doi.gov/observer/incidents/2026-TXBBR-000422"
+        }
+      ],
+      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27007"
+    },
+    {
       "id": "EONET_26571",
       "title": "Prescribed Fire OAK Compartment 29 RX, Bibb, Alabama",
       "description": null,
@@ -195204,168 +195366,6 @@
         }
       ],
       "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26414"
-    },
-    {
-      "id": "EONET_26446",
-      "title": "Wildfire in Burkina Faso 1033854",
-      "description": null,
-      "closed_at": "2026-11-14T00:00:00Z",
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "geometry_type": "Point",
-      "coordinates": [
-        -0.48580106248869,
-        14.692111952128
-      ],
-      "observed_at": "2026-11-11T19:00:00Z",
-      "magnitude_value": 5392,
-      "magnitude_unit": "hectare",
-      "sources": [
-        {
-          "id": "GDACS",
-          "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033854"
-        }
-      ],
-      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26446"
-    },
-    {
-      "id": "EONET_26447",
-      "title": "Wildfire in South Sudan 1033855",
-      "description": null,
-      "closed_at": "2026-11-14T00:00:00Z",
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "geometry_type": "Point",
-      "coordinates": [
-        25.772584815415,
-        8.0300302230337
-      ],
-      "observed_at": "2026-11-11T19:00:00Z",
-      "magnitude_value": 5485,
-      "magnitude_unit": "hectare",
-      "sources": [
-        {
-          "id": "GDACS",
-          "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033855"
-        }
-      ],
-      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26447"
-    },
-    {
-      "id": "EONET_26481",
-      "title": "Wildfire in Botswana 1033872",
-      "description": null,
-      "closed_at": "2026-11-14T00:00:00Z",
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "geometry_type": "Point",
-      "coordinates": [
-        26.686432703321,
-        -20.55037863312
-      ],
-      "observed_at": "2026-11-11T19:00:00Z",
-      "magnitude_value": 5245,
-      "magnitude_unit": "hectare",
-      "sources": [
-        {
-          "id": "GDACS",
-          "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033872"
-        }
-      ],
-      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26481"
-    },
-    {
-      "id": "EONET_26482",
-      "title": "Wildfire in Benin, Burkina Faso 1033873",
-      "description": null,
-      "closed_at": "2026-11-14T00:00:00Z",
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "geometry_type": "Point",
-      "coordinates": [
-        2.2735665135806,
-        11.496915822948
-      ],
-      "observed_at": "2026-11-11T19:00:00Z",
-      "magnitude_value": 5665,
-      "magnitude_unit": "hectare",
-      "sources": [
-        {
-          "id": "GDACS",
-          "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033873"
-        }
-      ],
-      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26482"
-    },
-    {
-      "id": "EONET_26483",
-      "title": "Wildfire in Nigeria 1033874",
-      "description": null,
-      "closed_at": "2026-11-14T00:00:00Z",
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "geometry_type": "Point",
-      "coordinates": [
-        5.8170284150314,
-        13.072361494802
-      ],
-      "observed_at": "2026-11-11T19:00:00Z",
-      "magnitude_value": 5181,
-      "magnitude_unit": "hectare",
-      "sources": [
-        {
-          "id": "GDACS",
-          "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033874"
-        }
-      ],
-      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26483"
-    },
-    {
-      "id": "EONET_26484",
-      "title": "Wildfire in Nigeria, Niger 1033880",
-      "description": null,
-      "closed_at": "2026-11-15T00:00:00Z",
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "geometry_type": "Point",
-      "coordinates": [
-        7.0244468510221,
-        12.857226085178
-      ],
-      "observed_at": "2026-11-11T19:00:00Z",
-      "magnitude_value": 5263,
-      "magnitude_unit": "hectare",
-      "sources": [
-        {
-          "id": "GDACS",
-          "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033880"
-        }
-      ],
-      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26484"
     }
   ]
 }
