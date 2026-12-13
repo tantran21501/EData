@@ -1,25 +1,25 @@
 {
   "sources": {
     "earthquakes": {
-      "lastAttemptAt": "2026-12-13T05:58:51.605Z",
-      "lastSuccessAt": "2026-12-13T05:58:51.605Z",
+      "lastAttemptAt": "2026-12-13T21:48:09.404Z",
+      "lastSuccessAt": "2026-12-13T21:48:09.404Z",
       "lastError": null,
-      "count": 2207
+      "count": 2081
     },
     "naturalEvents": {
-      "lastAttemptAt": "2026-12-13T05:58:51.979Z",
-      "lastSuccessAt": "2026-12-13T05:58:51.979Z",
+      "lastAttemptAt": "2026-12-13T21:48:09.862Z",
+      "lastSuccessAt": "2026-12-13T21:48:09.862Z",
       "lastError": null,
       "count": 500
     },
     "satellites": {
-      "lastAttemptAt": "2026-12-13T05:59:03.304Z",
-      "lastSuccessAt": "2026-12-13T05:59:03.304Z",
+      "lastAttemptAt": "2026-12-13T21:48:17.388Z",
+      "lastSuccessAt": "2026-12-13T21:48:17.388Z",
       "lastError": null,
-      "count": 16961
+      "count": 16959
     },
     "spaceWeather": {
-      "lastAttemptAt": "2026-12-13T05:59:14.492Z",
+      "lastAttemptAt": "2026-12-13T21:48:28.621Z",
       "lastError": "HTTP 404 for https://services.swpc.noaa.gov/products/solar-wind/mag-7-day.json"
     },
     "dayNight": {
