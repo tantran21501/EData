@@ -1,15 +1,15 @@
 {
   "sources": {
     "earthquakes": {
-      "lastAttemptAt": "2026-12-17T19:46:34.490Z",
-      "lastSuccessAt": "2026-12-17T19:46:34.490Z",
+      "lastAttemptAt": "2026-12-18T00:41:53.921Z",
+      "lastSuccessAt": "2026-12-18T00:41:53.921Z",
       "lastError": null,
-      "count": 2012
+      "count": 2021
     },
     "naturalEvents": {
-      "lastAttemptAt": "2026-12-17T19:46:38.626Z",
-      "lastSuccessAt": "2026-12-17T13:17:40.442Z",
-      "lastError": "HTTP 500 for https://eonet.gsfc.nasa.gov/api/v3/events?status=all&days=30&limit=500",
+      "lastAttemptAt": "2026-12-18T00:41:57.225Z",
+      "lastSuccessAt": "2026-12-18T00:41:57.225Z",
+      "lastError": null,
       "count": 500
     },
     "satellites": {
@@ -19,7 +19,7 @@
       "count": 16963
     },
     "spaceWeather": {
-      "lastAttemptAt": "2026-12-17T19:46:49.891Z",
+      "lastAttemptAt": "2026-12-18T00:42:08.499Z",
       "lastError": "HTTP 404 for https://services.swpc.noaa.gov/products/solar-wind/mag-7-day.json"
     },
     "dayNight": {
