@@ -3,7 +3,7 @@
   "dataset": "natural_events",
   "source": "NASA EONET",
   "source_url": "https://eonet.gsfc.nasa.gov/api/v3/events?status=all&days=30&limit=500",
-  "generated_at": "2026-12-18T17:44:43.040Z",
+  "generated_at": "2026-12-19T05:21:50.553Z",
   "period": "past_30_days",
   "count": 500,
   "items": [
@@ -32218,6 +32218,141 @@
       "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27261"
     },
     {
+      "id": "EONET_27297",
+      "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+      "description": null,
+      "closed_at": null,
+      "categories": [
+        {
+          "id": "wildfires",
+          "title": "Wildfires"
+        }
+      ],
+      "geometry_type": "Point",
+      "coordinates": [
+        -93.939825,
+        29.692123
+      ],
+      "observed_at": "2026-12-15T16:30:00Z",
+      "magnitude_value": 2166,
+      "magnitude_unit": "acres",
+      "sources": [
+        {
+          "id": "IRWIN",
+          "url": "https://irwin.doi.gov/observer/incidents/2026-TXTPR-000061"
+        }
+      ],
+      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27297"
+    },
+    {
+      "id": "EONET_27298",
+      "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+      "description": null,
+      "closed_at": null,
+      "categories": [
+        {
+          "id": "wildfires",
+          "title": "Wildfires"
+        }
+      ],
+      "geometry_type": "Point",
+      "coordinates": [
+        -95.566083,
+        28.91415
+      ],
+      "observed_at": "2026-12-15T13:49:00Z",
+      "magnitude_value": 4739,
+      "magnitude_unit": "acres",
+      "sources": [
+        {
+          "id": "IRWIN",
+          "url": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000011"
+        }
+      ],
+      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27298"
+    },
+    {
+      "id": "EONET_27299",
+      "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+      "description": null,
+      "closed_at": null,
+      "categories": [
+        {
+          "id": "wildfires",
+          "title": "Wildfires"
+        }
+      ],
+      "geometry_type": "Point",
+      "coordinates": [
+        -95.822778,
+        28.761167
+      ],
+      "observed_at": "2026-12-15T13:49:00Z",
+      "magnitude_value": 917,
+      "magnitude_unit": "acres",
+      "sources": [
+        {
+          "id": "IRWIN",
+          "url": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000020"
+        }
+      ],
+      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27299"
+    },
+    {
+      "id": "EONET_27300",
+      "title": "Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas",
+      "description": null,
+      "closed_at": null,
+      "categories": [
+        {
+          "id": "wildfires",
+          "title": "Wildfires"
+        }
+      ],
+      "geometry_type": "Point",
+      "coordinates": [
+        -95.271117,
+        29.098483
+      ],
+      "observed_at": "2026-12-15T13:48:00Z",
+      "magnitude_value": 2145,
+      "magnitude_unit": "acres",
+      "sources": [
+        {
+          "id": "IRWIN",
+          "url": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000040"
+        }
+      ],
+      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27300"
+    },
+    {
+      "id": "EONET_27296",
+      "title": "Prescribed Fire LF-81 Ft. Hood RX, Coryell, Texas",
+      "description": null,
+      "closed_at": "2026-12-16T00:00:00Z",
+      "categories": [
+        {
+          "id": "wildfires",
+          "title": "Wildfires"
+        }
+      ],
+      "geometry_type": "Point",
+      "coordinates": [
+        -97.720967,
+        31.3598
+      ],
+      "observed_at": "2026-12-15T11:45:00Z",
+      "magnitude_value": 550,
+      "magnitude_unit": "acres",
+      "sources": [
+        {
+          "id": "IRWIN",
+          "url": "https://irwin.doi.gov/observer/incidents/2026-TXBAR-000450"
+        }
+      ],
+      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27296"
+    },
+    {
       "id": "EONET_27258",
       "title": "Flood in Bolivia 1104324",
       "description": null,
@@ -61523,7 +61658,7 @@
     {
       "id": "EONET_27141",
       "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
-      "description": null,
+      "description": " ",
       "closed_at": null,
       "categories": [
         {
@@ -63652,6 +63787,33 @@
         }
       ],
       "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27006"
+    },
+    {
+      "id": "EONET_27295",
+      "title": "Prescribed Fire RX UPPER SHIRTS, Boise, Idaho",
+      "description": null,
+      "closed_at": null,
+      "categories": [
+        {
+          "id": "wildfires",
+          "title": "Wildfires"
+        }
+      ],
+      "geometry_type": "Point",
+      "coordinates": [
+        -116.191438,
+        44.140261
+      ],
+      "observed_at": "2026-12-07T09:36:00Z",
+      "magnitude_value": 525,
+      "magnitude_unit": "acres",
+      "sources": [
+        {
+          "id": "IRWIN",
+          "url": "https://irwin.doi.gov/observer/incidents/2026-IDSWS-001366"
+        }
+      ],
+      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27295"
     },
     {
       "id": "EONET_26834",
@@ -164076,168 +164238,6 @@
         }
       ],
       "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26779"
-    },
-    {
-      "id": "EONET_26805",
-      "title": "Wildfire in Brazil 1034163",
-      "description": null,
-      "closed_at": "2026-11-29T00:00:00Z",
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "geometry_type": "Point",
-      "coordinates": [
-        -51.521464787384,
-        -0.19544482940385
-      ],
-      "observed_at": "2026-11-24T19:00:00Z",
-      "magnitude_value": 5071,
-      "magnitude_unit": "hectare",
-      "sources": [
-        {
-          "id": "GDACS",
-          "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034163"
-        }
-      ],
-      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26805"
-    },
-    {
-      "id": "EONET_26806",
-      "title": "Wildfire in Central African Republic 1034154",
-      "description": null,
-      "closed_at": "2026-11-28T00:00:00Z",
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "geometry_type": "Point",
-      "coordinates": [
-        21.486124323735,
-        9.0853328229035
-      ],
-      "observed_at": "2026-11-24T19:00:00Z",
-      "magnitude_value": 5822,
-      "magnitude_unit": "hectare",
-      "sources": [
-        {
-          "id": "GDACS",
-          "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034154"
-        }
-      ],
-      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26806"
-    },
-    {
-      "id": "EONET_26863",
-      "title": "Wildfire in South Sudan 1034204",
-      "description": null,
-      "closed_at": "2026-12-01T00:00:00Z",
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "geometry_type": "Point",
-      "coordinates": [
-        28.790617550158,
-        8.2566925355312
-      ],
-      "observed_at": "2026-11-24T19:00:00Z",
-      "magnitude_value": 5068,
-      "magnitude_unit": "hectare",
-      "sources": [
-        {
-          "id": "GDACS",
-          "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034204"
-        }
-      ],
-      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26863"
-    },
-    {
-      "id": "EONET_26792",
-      "title": "Wildfire Bagley, Lafayette, Mississippi",
-      "description": "11 Miles NE from Oxford, MS",
-      "closed_at": null,
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "geometry_type": "Point",
-      "coordinates": [
-        -89.405333,
-        34.478889
-      ],
-      "observed_at": "2026-11-24T10:44:00Z",
-      "magnitude_value": 563,
-      "magnitude_unit": "acres",
-      "sources": [
-        {
-          "id": "IRWIN",
-          "url": "https://irwin.doi.gov/observer/incidents/2026-MSMNF-000751"
-        }
-      ],
-      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26792"
-    },
-    {
-      "id": "EONET_26793",
-      "title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
-      "description": null,
-      "closed_at": null,
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "geometry_type": "Point",
-      "coordinates": [
-        -88.5082286,
-        42.8927838
-      ],
-      "observed_at": "2026-11-24T08:15:00Z",
-      "magnitude_value": 1126.3,
-      "magnitude_unit": "acres",
-      "sources": [
-        {
-          "id": "IRWIN",
-          "url": "https://irwin.doi.gov/observer/incidents/2026-WIWIS-RX3541"
-        }
-      ],
-      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793"
-    },
-    {
-      "id": "EONET_26692",
-      "title": "Wildfire in Australia 1034058",
-      "description": null,
-      "closed_at": "2026-11-24T00:00:00Z",
-      "categories": [
-        {
-          "id": "wildfires",
-          "title": "Wildfires"
-        }
-      ],
-      "geometry_type": "Point",
-      "coordinates": [
-        127.99720902663,
-        -17.789065258641
-      ],
-      "observed_at": "2026-11-23T19:00:00Z",
-      "magnitude_value": 6773,
-      "magnitude_unit": "hectare",
-      "sources": [
-        {
-          "id": "GDACS",
-          "url": "https://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034058"
-        }
-      ],
-      "detail_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26692"
     }
   ]
 }
