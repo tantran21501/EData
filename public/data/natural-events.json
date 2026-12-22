@@ -3,7 +3,7 @@
   "dataset": "natural_events",
   "source": "NASA EONET",
   "source_url": "https://eonet.gsfc.nasa.gov/api/v3/events?status=all&days=30&limit=500",
-  "generated_at": "2026-12-21T21:07:08.083Z",
+  "generated_at": "2026-12-22T10:23:08.156Z",
   "period": "past_30_days",
   "count": 500,
   "items": [
@@ -64112,7 +64112,7 @@
       "id": "EONET_27088",
       "title": "Tropical Cyclone Yani",
       "description": null,
-      "closed_at": null,
+      "closed_at": "2026-12-21T00:00:00Z",
       "categories": [
         {
           "id": "severeStorms",
