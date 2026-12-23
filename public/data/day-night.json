@@ -2,8 +2,8 @@
   "schema_version": 1,
   "dataset": "day_night_parameters",
   "source": "Calculated locally",
-  "generated_at": "2026-12-21T21:07:19.328Z",
-  "day_of_year": 355,
-  "utc_date": "2026-12-21",
+  "generated_at": "2026-12-23T01:27:37.017Z",
+  "day_of_year": 357,
+  "utc_date": "2026-12-23",
   "note": "Calculate the solar terminator, sunrise and sunset on-device from time and coordinates; no API is required."
 }
