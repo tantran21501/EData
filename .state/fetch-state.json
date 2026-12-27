@@ -1,30 +1,30 @@
 {
   "sources": {
     "earthquakes": {
-      "lastAttemptAt": "2026-12-27T13:28:53.880Z",
-      "lastSuccessAt": "2026-12-27T13:28:53.880Z",
+      "lastAttemptAt": "2026-12-27T19:50:59.881Z",
+      "lastSuccessAt": "2026-12-27T19:50:59.881Z",
       "lastError": null,
-      "count": 1812
+      "count": 1815
     },
     "naturalEvents": {
-      "lastAttemptAt": "2026-12-27T13:28:57.155Z",
-      "lastSuccessAt": "2026-12-27T13:28:57.155Z",
+      "lastAttemptAt": "2026-12-27T19:51:00.414Z",
+      "lastSuccessAt": "2026-12-27T19:51:00.414Z",
       "lastError": null,
       "count": 500
     },
     "satellites": {
-      "lastAttemptAt": "2026-12-27T05:54:08.406Z",
-      "lastSuccessAt": "2026-12-27T05:54:08.406Z",
+      "lastAttemptAt": "2026-12-27T19:51:19.879Z",
+      "lastSuccessAt": "2026-12-27T19:51:19.879Z",
       "lastError": null,
-      "count": 16998
+      "count": 17004
     },
     "spaceWeather": {
-      "lastAttemptAt": "2026-12-27T13:29:08.448Z",
+      "lastAttemptAt": "2026-12-27T19:51:31.250Z",
       "lastError": "HTTP 404 for https://services.swpc.noaa.gov/products/solar-wind/mag-7-day.json"
     },
     "dayNight": {
-      "lastAttemptAt": "2026-12-26T17:44:31.536Z",
-      "lastSuccessAt": "2026-12-26T17:44:31.536Z",
+      "lastAttemptAt": "2026-12-27T19:51:31.252Z",
+      "lastSuccessAt": "2026-12-27T19:51:31.252Z",
       "lastError": null,
       "count": null
     }
