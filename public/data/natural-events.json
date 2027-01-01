@@ -3,7 +3,7 @@
   "dataset": "natural_events",
   "source": "NASA EONET",
   "source_url": "https://eonet.gsfc.nasa.gov/api/v3/events?status=all&days=30&limit=500",
-  "generated_at": "2026-12-31T23:40:32.255Z",
+  "generated_at": "2027-01-01T07:04:20.497Z",
   "period": "past_30_days",
   "count": 500,
   "items": [
